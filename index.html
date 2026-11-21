@@ -3,14 +3,142 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex">
-<title>THE OFFICE · Autorización</title>
+<meta name="description" content="THE OFFICE: herramienta interna de gestión de un negocio de venta en línea. Qué hace, qué no hace y cómo trata los datos.">
+<meta name="robots" content="index, follow">
+<title>THE OFFICE · Información de la aplicación</title>
+<style>
+  :root {
+    --fondo: #f4f5f7;
+    --tarjeta: #ffffff;
+    --texto: #1d2330;
+    --texto-suave: #4a5366;
+    --acento: #2b6cb0;
+    --acento-suave: #e6eff9;
+    --borde: #d9dee7;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --fondo: #12151c;
+      --tarjeta: #1b2030;
+      --texto: #e8ebf2;
+      --texto-suave: #aab3c5;
+      --acento: #7fb3ea;
+      --acento-suave: #1f2c42;
+      --borde: #2c3446;
+    }
+  }
+  :root[data-theme="dark"] {
+    --fondo: #12151c;
+    --tarjeta: #1b2030;
+    --texto: #e8ebf2;
+    --texto-suave: #aab3c5;
+    --acento: #7fb3ea;
+    --acento-suave: #1f2c42;
+    --borde: #2c3446;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--fondo);
+    color: var(--texto);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    line-height: 1.6;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 16px 48px; }
+  header { margin-bottom: 24px; }
+  .marca { font-size: 13px; letter-spacing: .12em; text-transform: uppercase; color: var(--acento); font-weight: 700; }
+  h1 { font-size: clamp(24px, 4vw, 32px); margin: 6px 0 8px; line-height: 1.25; }
+  .resumen { color: var(--texto-suave); margin: 0; }
+  section {
+    background: var(--tarjeta);
+    border: 1px solid var(--borde);
+    border-radius: 14px;
+    padding: 20px;
+    margin-bottom: 16px;
+  }
+  h2 { font-size: 18px; margin: 0 0 10px; }
+  p, li { margin: 0 0 8px; }
+  ul { padding-left: 20px; margin: 0; }
+  .etiqueta {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 2px 10px;
+    border-radius: 999px;
+    background: var(--acento-suave);
+    color: var(--acento);
+    margin-bottom: 8px;
+  }
+  dl { display: grid; grid-template-columns: minmax(140px, 200px) 1fr; gap: 8px 16px; margin: 0; }
+  dt { font-weight: 700; }
+  dd { margin: 0; color: var(--texto-suave); }
+  footer { color: var(--texto-suave); font-size: 13px; text-align: center; margin-top: 24px; }
+  @media (max-width: 560px) {
+    dl { grid-template-columns: 1fr; }
+    dt { margin-top: 8px; }
+  }
+</style>
 </head>
 <body>
 <main>
-<h1>THE OFFICE</h1>
-<p>Esta página recibe la respuesta de autorización de la aplicación de gestión interna de THE OFFICE.</p>
-<p>La autorización se completa desde la aplicación. No se almacena ningún dato en esta página.</p>
+  <header>
+    <div class="marca">THE OFFICE</div>
+    <h1>Aplicación de gestión interna de un negocio de venta en línea</h1>
+    <p class="resumen">Esta página describe la aplicación que usa la integración con Mercado Libre. Es informativa: no tiene formularios, no pide datos y no guarda información de visitantes.</p>
+  </header>
+
+  <section>
+    <span class="etiqueta">Qué es</span>
+    <h2>THE OFFICE</h2>
+    <p>Herramienta de uso propio para organizar la operación de un negocio de venta en línea (dropshipping). Se ejecuta en el equipo de su titular, y sus agentes ayudan a revisar pedidos, envíos y preguntas de compradores.</p>
+  </section>
+
+  <section>
+    <span class="etiqueta">Uso con Mercado Libre</span>
+    <h2>Qué hace</h2>
+    <ul>
+      <li>Lee los <strong>pedidos</strong> de la cuenta del propio titular.</li>
+      <li>Consulta el estado de los <strong>envíos</strong> de esos pedidos.</li>
+      <li>Lee las <strong>preguntas</strong> de compradores para dar seguimiento.</li>
+    </ul>
+    <p>En esta primera fase, la aplicación <strong>solo lee</strong> información. Cualquier acción de escritura (por ejemplo, publicar o cambiar precios y stock) requeriría una nueva solicitud y una aprobación explícita del titular.</p>
+  </section>
+
+  <section>
+    <span class="etiqueta">Límites</span>
+    <h2>Qué no hace</h2>
+    <ul>
+      <li>No opera cuentas de otros vendedores ni de terceros.</li>
+      <li>No realiza pagos, reembolsos, compras ni transferencias.</li>
+      <li>No publica productos ni modifica precios o stock sin aprobación.</li>
+      <li>No vende ni cede datos a terceros con fines comerciales.</li>
+    </ul>
+  </section>
+
+  <section>
+    <span class="etiqueta">Privacidad</span>
+    <h2>Cómo se tratan los datos</h2>
+    <dl>
+      <dt>Datos de Mercado Libre</dt>
+      <dd>Se usan solo para la operación del titular. Se guardan en su equipo y solo se envían a las interfaces de Mercado Libre que la operación necesita.</dd>
+      <dt>Proveedores de IA</dt>
+      <dd>Los agentes pueden usar proveedores de inteligencia artificial para procesar texto de la operación. Esos proveedores reciben solo el contenido necesario para la tarea.</dd>
+      <dt>Credenciales</dt>
+      <dd>Tokens y claves se guardan cifrados para el usuario de Windows del titular. No se muestran en pantalla, en registros ni en informes.</dd>
+      <dt>Esta página</dt>
+      <dd>Es estática: no usa cookies, no tiene formularios ni analítica, y no recopila datos de quien la visita.</dd>
+    </dl>
+  </section>
+
+  <section>
+    <span class="etiqueta">Autorización OAuth</span>
+    <h2>Cómo se conecta la cuenta</h2>
+    <p>La conexión usa OAuth 2.0 con PKCE (S256). El titular inicia sesión directamente en Mercado Libre; la aplicación nunca recibe su contraseña. Al terminar, Mercado Libre redirige a esta dirección, y la respuesta se valida en el equipo del titular antes de usarla.</p>
+  </section>
+
+  <footer>
+    <p>Última actualización: 21 de noviembre de 2026.</p>
+  </footer>
 </main>
 </body>
 </html>
